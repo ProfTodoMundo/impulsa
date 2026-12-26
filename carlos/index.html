@@ -137,6 +137,54 @@
     @media(max-width:800px){ .transfer-layout{grid-template-columns:1fr}.ads-grid-featured,.ads-grid-secondary{grid-template-columns:repeat(2,minmax(0,1fr))}.hero:before{right:-300px;opacity:.5}.section-heading{display:block}.section-heading p{margin-top:14px}.share-panel{margin-top:40px}}
     @media(max-width:570px){.shell{padding-inline:16px}.navbar{padding-block:15px}.navlinks{gap:10px}.navlinks a:not(.nav-pill){display:none}.nav-pill{padding:10px 13px}.hero{border-radius:22px;padding:39px 27px;min-height:340px}.hero:before{right:-350px;opacity:.3}.section{padding-top:52px}.account{padding:26px 22px}.clabe{font-size:26px;letter-spacing:0}.account-actions .btn{flex:1}.ads-grid-featured,.ads-grid-secondary{grid-template-columns:1fr}.ad-art,.ads-grid-featured .ad-art{height:167px}.tier-head{display:block}.tier-head p{margin-top:10px}.tier+.tier{margin-top:49px}.share-panel{padding:24px 20px}.share-panel img{width:83px;height:83px}.share-panel h2{font-size:22px} footer{flex-direction:column}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto} .btn,.ad,#toast{transition:none}}
+  
+
+    /* Contacto directo por WhatsApp */
+    .whatsapp-float {
+      position: fixed;
+      right: 24px;
+      right: max(24px, env(safe-area-inset-right));
+      bottom: 24px;
+      bottom: max(24px, env(safe-area-inset-bottom));
+      z-index: 30;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      min-height: 56px;
+      padding: 10px 19px 10px 12px;
+      border: 2px solid #fff;
+      border-radius: 999px;
+      background: #087d44;
+      color: #fff;
+      font-size: 15px;
+      font-weight: 800;
+      line-height: 1.2;
+      text-decoration: none;
+      box-shadow: 0 6px 22px rgba(0,0,0,.25);
+      transition: background .18s ease, transform .18s ease;
+    }
+    .whatsapp-float:hover { background: #066a3a; transform: translateY(-2px); }
+    .whatsapp-float:focus-visible { outline: 3px solid #152417; outline-offset: 4px; }
+    .whatsapp-float-icon {
+      width: 30px; height: 30px; display: grid; place-items: center;
+      border: 1.5px solid currentColor; border-radius: 50%;
+      font-family: Arial, sans-serif; font-size: 18px; line-height: 1;
+    }
+    footer { padding-bottom: 104px; }
+    #toast { bottom: 94px; }
+    @media (max-width:570px) {
+      .whatsapp-float {
+        right: 14px; right: max(14px, env(safe-area-inset-right));
+        bottom: 14px; bottom: max(14px, env(safe-area-inset-bottom));
+        min-height: 52px; font-size: 14px; padding: 9px 15px 9px 10px;
+      }
+      footer { padding-bottom: 92px; }
+      #toast { bottom: 82px; }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .whatsapp-float { transition: none; }
+      .whatsapp-float:hover { transform: none; }
+    }
   </style>
 </head>
 <body>
@@ -413,5 +461,9 @@
     });
   })();
   </script>
+  <a class="whatsapp-float" href="https://wa.me/524423210333?text=Hola%2C%20Carlos.%20Vi%20tu%20p%C3%A1gina%20de%20transferencias%20y%20proyectos%20y%20me%20gustar%C3%ADa%20ponerme%20en%20contacto%20contigo." target="_blank" rel="noopener noreferrer" aria-label="Contactar a Carlos por WhatsApp">
+    <span class="whatsapp-float-icon" aria-hidden="true">☎</span>
+    <span>WhatsApp</span>
+  </a>
 </body>
 </html>
